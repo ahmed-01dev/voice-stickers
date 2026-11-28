@@ -1,0 +1,176 @@
+{
+  "packs": [
+    {
+      "id": "p1",
+      "name": "ردود سريعة",
+      "cover": "assets/cover-p1.webp",
+      "stickers": [
+        {
+          "id": "p1-01",
+          "phrase": "أيوه يا معلم",
+          "emoji": "👍",
+          "audio": "audio/p1-01.mp3"
+        },
+        {
+          "id": "p1-02",
+          "phrase": "تمام يا صاحبي",
+          "emoji": "✅",
+          "audio": "audio/p1-02.mp3"
+        },
+        {
+          "id": "p1-03",
+          "phrase": "ماشي يا عم",
+          "emoji": "👌",
+          "audio": "audio/p1-03.mp3"
+        },
+        {
+          "id": "p1-04",
+          "phrase": "خلاص يا باشا",
+          "emoji": "🎩",
+          "audio": "audio/p1-04.mp3"
+        },
+        {
+          "id": "p1-05",
+          "phrase": "على راسي",
+          "emoji": "🫡",
+          "audio": "audio/p1-05.mp3"
+        },
+        {
+          "id": "p1-06",
+          "phrase": "من عينيا",
+          "emoji": "👀",
+          "audio": "audio/p1-06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "ضحك وميمز مصري",
+      "cover": "assets/cover-p2.webp",
+      "stickers": [
+        {
+          "id": "p2-01",
+          "phrase": "ههههههه",
+          "emoji": "😂",
+          "audio": "audio/p2-01.mp3"
+        },
+        {
+          "id": "p2-02",
+          "phrase": "يا نهار أبيض",
+          "emoji": "😳",
+          "audio": "audio/p2-02.mp3"
+        },
+        {
+          "id": "p2-03",
+          "phrase": "احا بجد؟",
+          "emoji": "🤨",
+          "audio": "audio/p2-03.mp3"
+        },
+        {
+          "id": "p2-04",
+          "phrase": "ده كلام؟",
+          "emoji": "🙄",
+          "audio": "audio/p2-04.mp3"
+        },
+        {
+          "id": "p2-05",
+          "phrase": "يا عم صباح الفل",
+          "emoji": "🌞",
+          "audio": "audio/p2-05.mp3"
+        },
+        {
+          "id": "p2-06",
+          "phrase": "مش قادر",
+          "emoji": "🤣",
+          "audio": "audio/p2-06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "صباح ومساء وتحيات",
+      "cover": "assets/cover-p3.webp",
+      "stickers": [
+        {
+          "id": "p3-01",
+          "phrase": "صباح الفل",
+          "emoji": "🌅",
+          "audio": "audio/p3-01.mp3"
+        },
+        {
+          "id": "p3-02",
+          "phrase": "مساء الخير",
+          "emoji": "🌙",
+          "audio": "audio/p3-02.mp3"
+        },
+        {
+          "id": "p3-03",
+          "phrase": "جمعة مباركة",
+          "emoji": "🕌",
+          "audio": "audio/p3-03.mp3"
+        },
+        {
+          "id": "p3-04",
+          "phrase": "كل سنة وانت طيب",
+          "emoji": "🎉",
+          "audio": "audio/p3-04.mp3"
+        },
+        {
+          "id": "p3-05",
+          "phrase": "تصبح على خير",
+          "emoji": "😴",
+          "audio": "audio/p3-05.mp3"
+        },
+        {
+          "id": "p3-06",
+          "phrase": "سلام يا صاحبي",
+          "emoji": "👋",
+          "audio": "audio/p3-06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "حب وشكر واعتذار",
+      "cover": "assets/cover-p4.webp",
+      "stickers": [
+        {
+          "id": "p4-01",
+          "phrase": "بحبك",
+          "emoji": "❤️",
+          "audio": "audio/p4-01.mp3"
+        },
+        {
+          "id": "p4-02",
+          "phrase": "تسلم إيدك",
+          "emoji": "🙏",
+          "audio": "audio/p4-02.mp3"
+        },
+        {
+          "id": "p4-03",
+          "phrase": "شكرا يا غالي",
+          "emoji": "🌹",
+          "audio": "audio/p4-03.mp3"
+        },
+        {
+          "id": "p4-04",
+          "phrase": "حقك عليا",
+          "emoji": "🥺",
+          "audio": "audio/p4-04.mp3"
+        },
+        {
+          "id": "p4-05",
+          "phrase": "متزعلش",
+          "emoji": "🤗",
+          "audio": "audio/p4-05.mp3"
+        },
+        {
+          "id": "p4-06",
+          "phrase": "انت حبيبي",
+          "emoji": "💕",
+          "audio": "audio/p4-06.mp3"
+        }
+      ]
+    }
+  ]
+}
